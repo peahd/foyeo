@@ -32,7 +32,6 @@ model_config:
     text_length: 77
     clip_length: 64 
     sync_length: 192
-    use_mmaudio_singleblock: True
     depth_triple_ssl_encoder: null
     depth_single_ssl_encoder: 8
     use_repa_with_audiossl: True
